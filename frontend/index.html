@@ -356,6 +356,45 @@ async function judgeRun(){
 
 loadMarket();
 (async()=>{ const m = await get("/api/market"); m.companies.forEach(c=>SECTORS[c.code]=c.sector); })();
+// boot: if the desk already ran (cached analyses on the server), show it instantly
+(async()=>{
+  const a = await get("/api/analyses");
+  if(a.analyses && a.analyses.length){
+    window.__ANALYSES = a.analyses;
+    DESK = { analyses: a.analyses, portfolio: null, risk: null, stress: null };
+    const cards = document.getElementById("cards");
+    if(cards) cards.innerHTML = a.analyses.map(an => `
+      <div class="card" onclick="openDrawer('${an.code}')">
+        <div class="row"><span class="code">${an.code}</span><span class="sec">${sector(an.code)}</span></div>
+        <div class="pbar"><i style="width:${an.forecast.p*100}%"></i></div>
+        <div class="p">P(beat index, 4w) = <b>${(an.forecast.p*100).toFixed(0)}%</b> · conf ${((an.judge.confidence||0)*100).toFixed(0)}%</div>
+        <div class="thesis">${an.judge.thesis||""}</div>
+        <div style="margin-top:8px;font-size:.72rem;color:var(--muted)">cited facts: ${(an.judge.key_facts||[]).length} · quarantined ignored: ${(an.quarantined||[]).length}</div>
+      </div>`).join("");
+    document.getElementById("runLbl").textContent = "Re-run the research desk";
+    const st = document.getElementById("runState");
+    if(st) st.textContent = `loaded ${a.analyses.length} cached analyses (tap any company for the debate)`;
+  }
+})();
+(async()=>{ // fill risk KPIs + portfolio table from the cached run
+  try{
+    const p = await get("/api/portfolio");
+    if(p.risk){
+      document.getElementById("k-sharpe").textContent = p.risk.sharpe_paper.toFixed(2);
+      document.getElementById("k-dd").textContent = (p.risk.max_drawdown*100).toFixed(2)+"%";
+    }
+    if(p.portfolio){
+      window.__ANALYSES = window.__ANALYSES || [];
+      const tb = document.querySelector("#pfTable tbody");
+      const rows = Object.entries(p.portfolio.weights).filter(([c,w])=>w>0).map(([c,w])=>{
+        const an = window.__ANALYSES.find(x=>x.code===c);
+        const pr = an ? (an.forecast.p*100).toFixed(0) : "–";
+        return `<tr><td>${c}</td><td class="num">${(w*100).toFixed(1)}%</td><td class="num">${pr}%</td><td class="num" style="color:var(--good)">yes</td></tr>`;
+      }).join("");
+      if(tb) tb.innerHTML = rows + `<tr><td>cash</td><td class="num">${(p.portfolio.cash*100).toFixed(1)}%</td><td colspan="2" class="num" style="color:var(--muted)">stress hit ${(p.stress.portfolio_hit*100).toFixed(1)}% — survives</td></tr>`;
+    }
+  }catch(e){}
+})();
 </script>
 </body>
 </html>
