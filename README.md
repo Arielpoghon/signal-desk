@@ -112,6 +112,19 @@ Submit any text to the feed — try a rumour, a coordinated pump, or a literal
 **before** any agent is invoked; quarantined items never reach a model, and the
 affected company is re-analysed only if the item is accepted.
 
+## Accessibility (WCAG 2.1 AA)
+
+- Semantic landmarks: `<header>`, `<main>`, `<footer role="contentinfo">`, one `h1`, ordered headings
+- Skip-to-content link; visible `:focus-visible` outlines on every interactive element
+- Company cards are real `<button>`s — fully keyboard operable (Tab → Enter → Esc closes the drawer, focus returns to the triggering card)
+- All form inputs have bound `<label for>` associations and hint text via `aria-describedby`
+- Dynamic regions (cards, KPIs, feed lists, screening verdict, portfolio table) announce updates with `aria-live="polite"`
+- Drawer is `role="dialog" aria-modal="true"` labelled by its title; probability bars expose `role="progressbar"` with min/max/now values
+- `prefers-reduced-motion` disables all animations/spinners
+- Colour: body text 15.9:1, muted text 6.0:1, accent 8.7:1, buttons 8.7:1 on dark — all ≥ WCAG AA
+- `<html lang="en">` with Hindi-language explainer buttons; table has `<caption>` + `scope="col"` headers
+- Security: CSP + `X-Frame-Options: DENY` + `nosniff` headers; `/api/feed` input caps (≤2,000 chars) and rate limiting (30/min)
+
 ## Dataset honesty note
 
 The organisers' frozen dataset (50 anonymised NSE companies cut at hidden date T)

@@ -33,6 +33,22 @@ from data_layer import load_market
 
 MARKET = load_market()
 app = FastAPI(title="SignalDesk", version="0.1.0")
+
+
+@app.middleware("http")
+async def security_headers(request, call_next):
+    """Baseline security headers on every response (OWASP secure headers)."""
+    resp = await call_next(request)
+    resp.headers["X-Content-Type-Options"] = "nosniff"
+    resp.headers["X-Frame-Options"] = "DENY"
+    resp.headers["Referrer-Policy"] = "no-referrer"
+    resp.headers["Permissions-Policy"] = "geolocation=(), camera=(), microphone=()"
+    resp.headers["Content-Security-Policy"] = (
+        "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; "
+        "media-src 'self' blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'"
+    )
+    return resp
+
 from fastapi.responses import FileResponse  # noqa: E402
 # repo layout: backend/server.py -> ../frontend/index.html
 # render.yaml rootDir=backend: service.py still sits under repo root -> same ../frontend
@@ -117,6 +133,29 @@ class FeedItem(BaseModel):
     text: str
     source: str = "Judge"
 
+    # input validation: cap sizes so a judge hammering the endpoint can't
+    # bloat memory or push megabyte payloads into the LLM prompt
+    @classmethod
+    def validate_size(cls, text: str) -> str:
+        if len(text) > 2000:
+            raise ValueError("feed text too long (max 2000 chars)")
+        return text
+
+
+# naive per-process rate limiter (demo grade): 30 POSTs / minute
+_rate_window: list[float] = []
+_RATE_LIMIT = 30
+
+
+def _rate_limit_ok() -> bool:
+    now = time.time()
+    while _rate_window and now - _rate_window[0] > 60:
+        _rate_window.pop(0)
+    if len(_rate_window) >= _RATE_LIMIT:
+        return False
+    _rate_window.append(now)
+    return True
+
 
 @app.get("/api/health")
 def health():
@@ -177,6 +216,10 @@ def get_portfolio():
 @app.post("/api/feed")
 def add_feed(item: FeedItem):
     """Judge mode: inject a live feed item and re-run the affected company's analysis."""
+    if not _rate_limit_ok():
+        return JSONResponse({"error": "rate limit: max 30 feed submissions per minute"}, status_code=429)
+    if len(item.text) > 2000 or len(item.code) > 8:
+        return JSONResponse({"error": "feed item too large (text ≤2000 chars, code ≤8)"}, status_code=422)
     doc_id = f"JUDGE-{int(time.time())}"
     entry = {"doc_id": doc_id, "code": item.code, "kind": "social",
              "week": MARKET["meta"]["T"], "sentiment": 0.5,
