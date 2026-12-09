@@ -1,0 +1,76 @@
+{
+ "forecasts": [
+  {
+   "code": "A01",
+   "metric": "beat_index_4w",
+   "p": 0.62,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A02",
+   "metric": "beat_index_4w",
+   "p": 0.62,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A03",
+   "metric": "beat_index_4w",
+   "p": 0.55,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A04",
+   "metric": "beat_index_4w",
+   "p": 0.45,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A05",
+   "metric": "beat_index_4w",
+   "p": 0.55,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A06",
+   "metric": "beat_index_4w",
+   "p": 0.45,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A07",
+   "metric": "beat_index_4w",
+   "p": 0.65,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A08",
+   "metric": "beat_index_4w",
+   "p": 0.52,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A09",
+   "metric": "beat_index_4w",
+   "p": 0.42,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A10",
+   "metric": "beat_index_4w",
+   "p": 0.62,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A11",
+   "metric": "beat_index_4w",
+   "p": 0.58,
+   "committed_at": "sealed-at-T"
+  },
+  {
+   "code": "A12",
+   "metric": "beat_index_4w",
+   "p": 0.35,
+   "committed_at": "sealed-at-T"
+  }
+ ]
+}
