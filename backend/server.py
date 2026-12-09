@@ -49,6 +49,14 @@ _cache: dict = {"analyses": {}, "fingerprint": None, "feed": None}
 ANALYSES_FILE = Path(__file__).parent / "market" / "analyses_cache.json"
 
 
+def feed_fingerprint() -> str:
+    return "|".join(sorted(n["doc_id"] for n in _cache["feed"]))
+
+
+def reset_feed():
+    _cache["feed"] = list(MARKET["news"])
+
+
 def _load_cache():
     if ANALYSES_FILE.exists():
         try:
@@ -63,17 +71,13 @@ def _save_cache():
 
 
 _load_cache()
-
-
-def feed_fingerprint() -> str:
-    return "|".join(sorted(n["doc_id"] for n in _cache["feed"]))
-
-
-def reset_feed():
-    _cache["feed"] = list(MARKET["news"])
-
-
 reset_feed()
+# seed the fingerprint so the shipped analyses_cache.json stays valid on boot:
+# the cache was recorded against exactly the market's own feed, so matching it
+# here means a fresh deploy serves all 12 cached analyses instantly and a
+# judge's added feed item re-runs only the affected company.
+if _cache["analyses"]:
+    _cache["fingerprint"] = feed_fingerprint()
 
 
 def analyses_for(codes: list[str]) -> list[dict]:

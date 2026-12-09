@@ -23,16 +23,34 @@ from guardrails import screen_feed, detect_injection  # noqa: E402
 from data_layer import load_market  # noqa: E402
 
 # ------------------------------------------------------------------ LLM runtime
-try:  # host with the z-ai CLI (dev/sandbox) -> live LLM
+def _pick_runtime():
+    """Live LLM only if the z-ai CLI actually runs on this host; else offline.
+
+    Importing runtime_host alone isn't enough of a check (the module is just
+    Python); we verify the binary exists and answers, so a deployed host that
+    merely carries the file falls through to the deterministic runtime.
+    """
+    import shutil
+    import subprocess
+
+    if not shutil.which("z-ai"):
+        return "offline", None
+    try:
+        subprocess.run(["z-ai", "--help"], capture_output=True, timeout=20)
+    except Exception:  # noqa: BLE001
+        return "offline", None
     import runtime_host
 
-    llm = runtime_host.llm
-    RUNTIME = "host"
-except ImportError:  # deployed host (Render et al.) -> deterministic runtime
+    return "host", runtime_host.llm
+
+
+RUNTIME, _llm = _pick_runtime()
+if RUNTIME == "host":
+    llm = _llm
+else:
     import runtime_offline
 
     llm = runtime_offline.llm
-    RUNTIME = "offline"
 
 
 def parse_json(raw: str) -> dict:
