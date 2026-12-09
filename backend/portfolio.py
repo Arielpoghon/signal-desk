@@ -71,6 +71,13 @@ def build_portfolio(analyses: list[dict], companies: list[dict]) -> dict:
         budget = (LIMITS["max_drawdown"] / 0.20) * 0.995
         factor = budget / equity if equity > 0 else 1.0
         weights = {c: round(w * factor, 4) for c, w in weights.items()}
+        # rounding can leave us a hair over budget — trim the largest position
+        while sum(weights.values()) * 0.20 > LIMITS["max_drawdown"]:
+            top = max(weights, key=weights.get)
+            weights[top] = round(weights[top] - 0.001, 4)
+            if weights[top] <= 0:
+                del weights[top]
+                break
 
     cash = round(max(1.0 - sum(weights.values()), 0.0), 4)
     analyses_map = {a["code"]: a for a in analyses}
