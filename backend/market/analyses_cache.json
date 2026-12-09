@@ -1,0 +1,2537 @@
+{
+ "A01": {
+  "code": "A01",
+  "fundamentals": {
+   "summary": "Company A01 operates in Sector-Fin with 4100 million shares outstanding. It reported consistent 14.0% year-on-year revenue growth across four quarters, with profit after tax ranging from INR 778.8 Cr to INR 1255.4 Cr. Margins held steady in the first two quarters and expanded in the last two. The board affirmed existing guidance each quarter, and no material litigation was disclosed. Fundamental quality score is 4.00 of 1.00. Related-party transactions were reviewed and found in order. Management reiterated medium-term growth targets, with the CFO noting input cost hedging when addressing margin sustainability concerns.",
+   "claims": [
+    {
+     "fact": "Company A01 operates in Sector-Fin",
+     "doc_id": "FIL-A01-AR",
+     "quote": "Company A01 operates in Sector-Fin with 4100 million shares outstanding."
+    },
+    {
+     "fact": "Revenue for Q1 was INR 5489.1 Cr, up 14.0% year-on-year",
+     "doc_id": "FIL-A01-Q1",
+     "quote": "Revenue for the quarter stood at INR 5489.1 Cr, up 14.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q1 was INR 884.3 Cr",
+     "doc_id": "FIL-A01-Q1",
+     "quote": "Profit after tax was INR 884.3 Cr; margins held versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q2 was INR 6495.5 Cr, up 14.0% year-on-year",
+     "doc_id": "FIL-A01-Q2",
+     "quote": "Revenue for the quarter stood at INR 6495.5 Cr, up 14.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q2 was INR 995.0 Cr",
+     "doc_id": "FIL-A01-Q2",
+     "quote": "Profit after tax was INR 995.0 Cr; margins held versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q3 was INR 7118.0 Cr, up 14.0% year-on-year",
+     "doc_id": "FIL-A01-Q3",
+     "quote": "Revenue for the quarter stood at INR 7118.0 Cr, up 14.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q3 was INR 778.8 Cr",
+     "doc_id": "FIL-A01-Q3",
+     "quote": "Profit after tax was INR 778.8 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q4 was INR 8160.1 Cr, up 14.0% year-on-year",
+     "doc_id": "FIL-A01-Q4",
+     "quote": "Revenue for the quarter stood at INR 8160.1 Cr, up 14.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q4 was INR 1255.4 Cr",
+     "doc_id": "FIL-A01-Q4",
+     "quote": "Profit after tax was INR 1255.4 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Board affirmed existing guidance each quarter",
+     "doc_id": "FIL-A01-Q1",
+     "quote": "The board affirmed existing guidance; no material litigation was disclosed."
+    },
+    {
+     "fact": "No material litigation was disclosed",
+     "doc_id": "FIL-A01-Q1",
+     "quote": "The board affirmed existing guidance; no material litigation was disclosed."
+    },
+    {
+     "fact": "Fundamental quality score is 4.00 of 1.00",
+     "doc_id": "FIL-A01-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00."
+    },
+    {
+     "fact": "Related-party transactions were reviewed and found in order",
+     "doc_id": "FIL-A01-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order."
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets",
+     "doc_id": "TR-A01-EC",
+     "quote": "Management reiterated medium-term growth targets on the call."
+    },
+    {
+     "fact": "CFO noted input cost hedging when addressing margin sustainability",
+     "doc_id": "TR-A01-EC",
+     "quote": "Analysts probed margin sustainability; CFO pointed to input cost hedging."
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.5,
+   "drivers": [
+    {
+     "point": "RBI policy: repo cut 25 bps, dovish commentary",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "CPI print above expectation",
+     "doc_id": "MACRO-02"
+    },
+    {
+     "point": "Global risk-off: crude spikes",
+     "doc_id": "MACRO-03"
+    },
+    {
+     "point": "Strong GST collections, macro beat",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Company A01 demonstrates strong financial performance with consistent 14.0% year-on-year revenue growth across Q1-Q3, reaching INR 7118.0 Cr in Q3",
+    "doc_id": "FIL-A01-Q3"
+   },
+   {
+    "point": "Profit after tax has grown from INR 884.3 Cr in Q1 to INR 995.0 Cr in Q2, showing improving profitability",
+    "doc_id": "FIL-A01-Q2"
+   },
+   {
+    "point": "Company operates in Sector-Fin with 4100 million shares outstanding, indicating established market presence",
+    "doc_id": "FIL-A01-AR"
+   },
+   {
+    "point": "Positive 8-week return of 2.58% with low volatility (2.94%) suggests stable performance",
+    "doc_id": "A01.Quant"
+   },
+   {
+    "point": "Favorable monetary policy environment with RBI repo rate cut of 25 bps supports financial sector growth",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Strong GST collections indicate broader economic strength benefiting financial institutions",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "bear": [
+   {
+    "point": "The company's 8-week volatility of 0.0294 indicates significant price fluctuation despite recent positive returns",
+    "doc_id": "A01"
+   },
+   {
+    "point": "Persistent inflation (CPI print above expectation) creates potential for tighter monetary policy, negatively affecting financial sector valuations",
+    "doc_id": "MACRO-02"
+   },
+   {
+    "point": "Global risk-off environment with crude price spikes increases input costs and margin pressures for financial institutions",
+    "doc_id": "MACRO-03"
+   },
+   {
+    "point": "While revenue growth appears consistent at 14% YoY, the company's margins are only 'holding' rather than expanding, suggesting potential margin compression risks",
+    "doc_id": "FIL-A01-Q1"
+   },
+   {
+    "point": "The company's valuation of INR 855.21 per share appears elevated given the uncertain macro environment with rising inflation and global risk-off sentiment",
+    "doc_id": "A01"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.62,
+   "thesis": "Company A01 shows solid financial growth with consistent revenue increases and improving profits, but faces challenges from inflation and global uncertainty that could limit its short-term performance.",
+   "key_facts": [
+    {
+     "fact": "Company A01 demonstrates strong financial performance with consistent 14.0% year-on-year revenue growth across Q1-Q3, reaching INR 7118.0 Cr in Q3",
+     "doc_id": "FIL-A01-Q3",
+     "quote": "Revenue for the quarter stood at INR 7118.0 Cr, up 14.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax has grown from INR 884.3 Cr in Q1 to INR 995.0 Cr in Q2, showing improving profitability",
+     "doc_id": "FIL-A01-Q2",
+     "quote": "Profit after tax was INR 995.0 Cr; margins held versus the year-ago period."
+    },
+    {
+     "fact": "Persistent inflation (CPI print above expectation) creates potential for tighter monetary policy, negatively affecting financial sector valuations",
+     "doc_id": "MACRO-02",
+     "quote": "CPI print above expectation"
+    }
+   ],
+   "confidence": 0.7
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.62
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 855.21,
+   "ret_8w": 0.0258,
+   "vol_8w": 0.0294
+  }
+ },
+ "A02": {
+  "code": "A02",
+  "fundamentals": {
+   "summary": "Company A02 operates in Sector-Tech with consistent 22.0% YoY revenue growth across four quarters, expanding margins in Q1, Q3, and Q4, and affirmed guidance with no material litigation disclosed. Fundamental quality score is 4.00 of 1.00.",
+   "claims": [
+    {
+     "fact": "Revenue for the quarter stood at INR 6132.4 Cr, up 22.0% year-on-year",
+     "doc_id": "FIL-A02-Q1",
+     "quote": "Revenue for the quarter stood at INR 6132.4 Cr, up 22.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 690.1 Cr; margins expanded versus the year-ago period",
+     "doc_id": "FIL-A02-Q1",
+     "quote": "Profit after tax was INR 690.1 Cr; margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Revenue for the quarter stood at INR 7165.6 Cr, up 22.0% year-on-year",
+     "doc_id": "FIL-A02-Q2",
+     "quote": "Revenue for the quarter stood at INR 7165.6 Cr, up 22.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 1039.0 Cr; margins held versus the year-ago period",
+     "doc_id": "FIL-A02-Q2",
+     "quote": "Profit after tax was INR 1039.0 Cr; margins held versus the year-ago period"
+    },
+    {
+     "fact": "Revenue for the quarter stood at INR 8862.2 Cr, up 22.0% year-on-year",
+     "doc_id": "FIL-A02-Q3",
+     "quote": "Revenue for the quarter stood at INR 8862.2 Cr, up 22.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 948.4 Cr; margins expanded versus the year-ago period",
+     "doc_id": "FIL-A02-Q3",
+     "quote": "Profit after tax was INR 948.4 Cr; margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Revenue for the quarter stood at INR 11310.9 Cr, up 22.0% year-on-year",
+     "doc_id": "FIL-A02-Q4",
+     "quote": "Revenue for the quarter stood at INR 11310.9 Cr, up 22.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 1594.3 Cr; margins expanded versus the year-ago period",
+     "doc_id": "FIL-A02-Q4",
+     "quote": "Profit after tax was INR 1594.3 Cr; margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Company A02 operates in Sector-Tech with 2700 million shares outstanding",
+     "doc_id": "FIL-A02-AR",
+     "quote": "Company A02 operates in Sector-Tech with 2700 million shares outstanding"
+    },
+    {
+     "fact": "Fundamental quality score computed by the desk: 4.00 of 1.00",
+     "doc_id": "FIL-A02-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00"
+    },
+    {
+     "fact": "Related-party transactions were reviewed by the audit committee and found in order",
+     "doc_id": "FIL-A02-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order"
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets on the call",
+     "doc_id": "TR-A02-EC",
+     "quote": "Management reiterated medium-term growth targets on the call"
+    },
+    {
+     "fact": "Analysts probed margin sustainability; CFO pointed to input cost hedging",
+     "doc_id": "TR-A02-EC",
+     "quote": "Analysts probed margin sustainability; CFO pointed to input cost hedging"
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.75,
+   "drivers": [
+    {
+     "point": "Company A02 wins multi-year enterprise contract, guidance raised",
+     "doc_id": "NEWS-001"
+    },
+    {
+     "point": "RBI policy: repo cut 25 bps, dovish commentary",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "Strong GST collections, macro beat",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Company A02 demonstrates consistent revenue growth with 22.0% year-on-year increase across three consecutive quarters",
+    "doc_id": "FIL-A02-Q1"
+   },
+   {
+    "point": "Company A02 achieved significant profit after tax of INR 690.1 Cr in Q1 with expanding margins",
+    "doc_id": "FIL-A02-Q1"
+   },
+   {
+    "point": "Company A02 increased profit after tax to INR 1039.0 Cr in Q2 while maintaining margins",
+    "doc_id": "FIL-A02-Q2"
+   },
+   {
+    "point": "Company A02 achieved INR 948.4 Cr profit after tax in Q3 with further margin expansion",
+    "doc_id": "FIL-A02-Q3"
+   },
+   {
+    "point": "Company A02 won a multi-year enterprise contract with raised guidance",
+    "doc_id": "NEWS-001"
+   },
+   {
+    "point": "Favorable monetary policy with 25 bps repo cut provides supportive environment",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Strong GST collections indicate positive macroeconomic trends",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "bear": [
+   {
+    "point": "The company's profit after tax shows significant volatility, with a substantial increase from INR 690.1 Cr in Q1 to INR 1039.0 Cr in Q2, followed by a decrease to INR 948.4 Cr in Q3 (FIL-A02-Q1, FIL-A02-Q2, FIL-A02-Q3)",
+    "doc_id": "FIL-A02-Q1"
+   },
+   {
+    "point": "Despite revenue consistently growing at 22.0% year-on-year across all quarters, the profit margins are unstable, expanding in some quarters while merely holding in others, suggesting operational challenges (FIL-A02-Q1, FIL-A02-Q2, FIL-A02-Q3)",
+    "doc_id": "FIL-A02-Q2"
+   },
+   {
+    "point": "The 8-week volatility of 4.6% indicates price fluctuations that may not be fully justified by the fundamental performance, suggesting potential market overreaction (A02. Quant)",
+    "doc_id": "A02. Quant"
+   },
+   {
+    "point": "While the company won a multi-year enterprise contract, the impact on long-term sustainability remains uncertain without visibility into contract terms and renewal likelihood (NEWS-001)",
+    "doc_id": "NEWS-001"
+   },
+   {
+    "point": "The company's valuation appears stretched given the inconsistent profit growth despite steady revenue increases, creating potential downside risk if margin pressures continue (A02. Quant, FIL-A02-Q1, FIL-A02-Q2, FIL-A02-Q3)",
+    "doc_id": "A02. Quant"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.62,
+   "thesis": "Company A02 shows strong revenue growth but has inconsistent profits and volatile stock prices. While recent wins and positive economic factors support a positive outlook, the profit volatility and stretched valuation suggest caution.",
+   "key_facts": [
+    {
+     "fact": "Revenue for the quarter stood at INR 8862.2 Cr, up 22.0% year-on-year",
+     "doc_id": "FIL-A02-Q3",
+     "quote": "Revenue for the quarter stood at INR 8862.2 Cr, up 22.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 948.4 Cr; margins expanded versus the year-ago period",
+     "doc_id": "FIL-A02-Q3",
+     "quote": "Profit after tax was INR 948.4 Cr; margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The company's profit after tax shows significant volatility, with a substantial increase from INR 690.1 Cr in Q1 to INR 1039.0 Cr in Q2, followed by a decrease to INR 948.4 Cr in Q3",
+     "doc_id": "FIL-A02-Q1",
+     "quote": "Profit after tax was INR 690.1 Cr; margins expanded versus the year-ago period"
+    }
+   ],
+   "confidence": 0.75
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.62
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 2583.38,
+   "ret_8w": 0.2041,
+   "vol_8w": 0.046
+  }
+ },
+ "A03": {
+  "code": "A03",
+  "fundamentals": {
+   "summary": "Company A03 operates in Sector-Energy with 8800 million shares outstanding. The company reported consistent 3.0% year-on-year revenue growth across four quarters, with fluctuating profits after tax ranging from INR 710.1 Cr to INR 860.6 Cr. Margins expanded versus the year-ago period in all quarters. The board affirmed existing guidance in each quarter, and no material litigation was disclosed. Related-party transactions were reviewed by the audit committee and found in order. Management reiterated medium-term growth targets on the call, with the CFO noting input cost hedging in response to analyst questions about margin sustainability. The company has a fundamental quality score of 4.00 of 1.00.",
+   "claims": [
+    {
+     "fact": "Revenue for Q1 was INR 5015.7 Cr, up 3.0% year-on-year",
+     "doc_id": "FIL-A03-Q1",
+     "quote": "Revenue for the quarter stood at INR 5015.7 Cr, up 3.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q1 was INR 767.4 Cr",
+     "doc_id": "FIL-A03-Q1",
+     "quote": "Profit after tax was INR 767.4 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q1",
+     "doc_id": "FIL-A03-Q1",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in Q1",
+     "doc_id": "FIL-A03-Q1",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in Q1",
+     "doc_id": "FIL-A03-Q1",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Revenue for Q2 was INR 5530.3 Cr, up 3.0% year-on-year",
+     "doc_id": "FIL-A03-Q2",
+     "quote": "Revenue for the quarter stood at INR 5530.3 Cr, up 3.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q2 was INR 710.1 Cr",
+     "doc_id": "FIL-A03-Q2",
+     "quote": "Profit after tax was INR 710.1 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q2",
+     "doc_id": "FIL-A03-Q2",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in Q2",
+     "doc_id": "FIL-A03-Q2",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in Q2",
+     "doc_id": "FIL-A03-Q2",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Revenue for Q3 was INR 5452.1 Cr, up 3.0% year-on-year",
+     "doc_id": "FIL-A03-Q3",
+     "quote": "Revenue for the quarter stood at INR 5452.1 Cr, up 3.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q3 was INR 848.7 Cr",
+     "doc_id": "FIL-A03-Q3",
+     "quote": "Profit after tax was INR 848.7 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q3",
+     "doc_id": "FIL-A03-Q3",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in Q3",
+     "doc_id": "FIL-A03-Q3",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in Q3",
+     "doc_id": "FIL-A03-Q3",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Revenue for Q4 was INR 5395.9 Cr, up 3.0% year-on-year",
+     "doc_id": "FIL-A03-Q4",
+     "quote": "Revenue for the quarter stood at INR 5395.9 Cr, up 3.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q4 was INR 860.6 Cr",
+     "doc_id": "FIL-A03-Q4",
+     "quote": "Profit after tax was INR 860.6 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q4",
+     "doc_id": "FIL-A03-Q4",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in Q4",
+     "doc_id": "FIL-A03-Q4",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in Q4",
+     "doc_id": "FIL-A03-Q4",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Company A03 operates in Sector-Energy",
+     "doc_id": "FIL-A03-AR",
+     "quote": "Company A03 operates in Sector-Energy"
+    },
+    {
+     "fact": "Company A03 has 8800 million shares outstanding",
+     "doc_id": "FIL-A03-AR",
+     "quote": "with 8800 million shares outstanding"
+    },
+    {
+     "fact": "Fundamental quality score computed by the desk is 4.00 of 1.00",
+     "doc_id": "FIL-A03-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00"
+    },
+    {
+     "fact": "Related-party transactions were reviewed by the audit committee and found in order",
+     "doc_id": "FIL-A03-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order"
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets on the call",
+     "doc_id": "TR-A03-EC",
+     "quote": "Management reiterated medium-term growth targets on the call"
+    },
+    {
+     "fact": "CFO pointed to input cost hedging in response to analyst questions about margin sustainability",
+     "doc_id": "TR-A03-EC",
+     "quote": "Analysts probed margin sustainability; CFO pointed to input cost hedging"
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.45,
+   "drivers": [
+    {
+     "point": "Refinery outage reduced production for the quarter",
+     "doc_id": "NEWS-003"
+    },
+    {
+     "point": "Successful refinery maintenance completion and reaffirmed production guidance",
+     "doc_id": "JUDGE-1796822368"
+    },
+    {
+     "point": "Global risk-off environment causing crude price spikes",
+     "doc_id": "MACRO-03"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Revenue for Q1 was INR 5015.7 Cr, up 3.0% year-on-year",
+    "doc_id": "FIL-A03-Q1"
+   },
+   {
+    "point": "Profit after tax for Q1 was INR 767.4 Cr",
+    "doc_id": "FIL-A03-Q1"
+   },
+   {
+    "point": "Margins expanded versus the year-ago period in Q1",
+    "doc_id": "FIL-A03-Q1"
+   },
+   {
+    "point": "The board affirmed existing guidance in Q1",
+    "doc_id": "FIL-A03-Q1"
+   },
+   {
+    "point": "No material litigation was disclosed in Q1",
+    "doc_id": "FIL-A03-Q1"
+   },
+   {
+    "point": "Revenue for Q2 was INR 5530.3 Cr, up 3.0% year-on-year",
+    "doc_id": "FIL-A03-Q2"
+   },
+   {
+    "point": "Successful refinery maintenance completion and reaffirmed production guidance",
+    "doc_id": "JUDGE-1796822368"
+   }
+  ],
+  "bear": [
+   {
+    "point": "The company experienced a refinery outage that reduced production for the quarter",
+    "doc_id": "NEWS-003"
+   },
+   {
+    "point": "Despite margin expansion, the 3.0% year-on-year revenue growth in both Q1 and Q2 is modest and may not be sustainable",
+    "doc_id": "FIL-A03-Q1"
+   },
+   {
+    "point": "The stock has declined 10.73% over the past 8 weeks, indicating market concerns",
+    "doc_id": "A03"
+   },
+   {
+    "point": "Global risk-off environment is causing crude price spikes, which could negatively impact future performance",
+    "doc_id": "MACRO-03"
+   },
+   {
+    "point": "The company only affirmed existing guidance rather than raising it, suggesting limited upside potential",
+    "doc_id": "FIL-A03-Q1"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.55,
+   "thesis": "Company A03 shows steady revenue growth and profitability with recent challenges including a refinery outage and market volatility. While the company has maintained guidance and demonstrated margin expansion, its modest growth rate and recent stock decline suggest balanced prospects for the next four weeks.",
+   "key_facts": [
+    {
+     "fact": "Revenue for Q2 was INR 5530.3 Cr, up 3.0% year-on-year",
+     "doc_id": "FIL-A03-Q2",
+     "quote": "Revenue for the quarter stood at INR 5530.3 Cr, up 3.0% year-on-year."
+    },
+    {
+     "fact": "The company experienced a refinery outage that reduced production for the quarter",
+     "doc_id": "NEWS-003",
+     "quote": "Refinery outage reduced production for the quarter"
+    },
+    {
+     "fact": "The stock has declined 10.73% over the past 8 weeks, indicating market concerns",
+     "doc_id": "A03",
+     "quote": "The stock has declined 10.73% over the past 8 weeks"
+    }
+   ],
+   "confidence": 0.7
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.55
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 243.13,
+   "ret_8w": -0.1073,
+   "vol_8w": 0.0351
+  }
+ },
+ "A04": {
+  "code": "A04",
+  "fundamentals": {
+   "summary": "Company A04 operates in Sector-Pharma with consistent 11.0% year-on-year revenue growth across four quarters, expanding margins, and affirmed guidance without material litigation. Fundamental quality score is 4.00 of 1.00 with 1900 million shares outstanding. Management reiterated medium-term growth targets, with CFO noting margin sustainability through input cost hedging.",
+   "claims": [
+    {
+     "fact": "Revenue for Q1 was INR 5692.9 Cr, up 11.0% year-on-year",
+     "doc_id": "FIL-A04-Q1",
+     "quote": "Revenue for the quarter stood at INR 5692.9 Cr, up 11.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q1 was INR 873.3 Cr",
+     "doc_id": "FIL-A04-Q1",
+     "quote": "Profit after tax was INR 873.3 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q2 was INR 6099.6 Cr, up 11.0% year-on-year",
+     "doc_id": "FIL-A04-Q2",
+     "quote": "Revenue for the quarter stood at INR 6099.6 Cr, up 11.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q2 was INR 1147.5 Cr",
+     "doc_id": "FIL-A04-Q2",
+     "quote": "Profit after tax was INR 1147.5 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q3 was INR 6868.2 Cr, up 11.0% year-on-year",
+     "doc_id": "FIL-A04-Q3",
+     "quote": "Revenue for the quarter stood at INR 6868.2 Cr, up 11.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q3 was INR 913.5 Cr",
+     "doc_id": "FIL-A04-Q3",
+     "quote": "Profit after tax was INR 913.5 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q4 was INR 7234.2 Cr, up 11.0% year-on-year",
+     "doc_id": "FIL-A04-Q4",
+     "quote": "Revenue for the quarter stood at INR 7234.2 Cr, up 11.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q4 was INR 962.9 Cr",
+     "doc_id": "FIL-A04-Q4",
+     "quote": "Profit after tax was INR 962.9 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Company operates in Sector-Pharma",
+     "doc_id": "FIL-A04-AR",
+     "quote": "Company A04 operates in Sector-Pharma with 1900 million shares outstanding."
+    },
+    {
+     "fact": "Fundamental quality score is 4.00 of 1.00",
+     "doc_id": "FIL-A04-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00."
+    },
+    {
+     "fact": "Related-party transactions were reviewed and found in order",
+     "doc_id": "FIL-A04-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order."
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets",
+     "doc_id": "TR-A04-EC",
+     "quote": "Management reiterated medium-term growth targets on the call."
+    },
+    {
+     "fact": "CFO pointed to input cost hedging for margin sustainability",
+     "doc_id": "TR-A04-EC",
+     "quote": "Analysts probed margin sustainability; CFO pointed to input cost hedging."
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.75,
+   "drivers": [
+    {
+     "point": "Company A04 receives USFDA approval for key formulation",
+     "doc_id": "NEWS-002"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Revenue for Q1 was INR 5692.9 Cr, up 11.0% year-on-year",
+    "doc_id": "FIL-A04-Q1"
+   },
+   {
+    "point": "Profit after tax for Q1 was INR 873.3 Cr",
+    "doc_id": "FIL-A04-Q1"
+   },
+   {
+    "point": "Revenue for Q2 was INR 6099.6 Cr, up 11.0% year-on-year",
+    "doc_id": "FIL-A04-Q2"
+   },
+   {
+    "point": "Profit after tax for Q2 was INR 1147.5 Cr",
+    "doc_id": "FIL-A04-Q2"
+   },
+   {
+    "point": "Revenue for Q3 was INR 6868.2 Cr, up 11.0% year-on-year",
+    "doc_id": "FIL-A04-Q3"
+   },
+   {
+    "point": "Profit after tax for Q3 was INR 913.5 Cr",
+    "doc_id": "FIL-A04-Q3"
+   },
+   {
+    "point": "Company A04 receives USFDA approval for key formulation",
+    "doc_id": "NEWS-002"
+   }
+  ],
+  "bear": [
+   {
+    "point": "Despite consistent 11.0% YoY revenue growth across Q1-Q3, Q3 profit after tax (INR 913.5 Cr) was significantly lower than Q2 (INR 1147.5 Cr), indicating potential margin pressure or rising costs that could impact future profitability.",
+    "doc_id": "FIL-A04-Q3"
+   },
+   {
+    "point": "The stock has shown negative 8-week returns of -6.39%, suggesting that the market may be pricing in concerns about sustainability of growth margins or future regulatory challenges despite recent USFDA approval.",
+    "doc_id": "A04.Quant"
+   },
+   {
+    "point": "While USFDA approval for a key formulation is positive, the company's recent financial data shows declining profitability from Q2 to Q3, raising questions about the translation of regulatory approvals into actual financial performance.",
+    "doc_id": "NEWS-002"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.45,
+   "thesis": "Company A04 has shown consistent revenue growth but faces concerns about declining profitability despite recent regulatory approval. The stock's recent negative performance and margin contraction suggest potential headwinds that may limit its ability to outperform the market in the near term.",
+   "key_facts": [
+    {
+     "fact": "Revenue grew 11.0% year-on-year across Q1-Q3",
+     "doc_id": "FIL-A04-Q3",
+     "quote": "Revenue for the quarter stood at INR 6868.2 Cr, up 11.0% year-on-year."
+    },
+    {
+     "fact": "Q3 profit after tax (INR 913.5 Cr) was significantly lower than Q2 (INR 1147.5 Cr)",
+     "doc_id": "FIL-A04-Q3",
+     "quote": "Profit after tax was INR 913.5 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "The stock has shown negative 8-week returns of -6.39%",
+     "doc_id": "A04.Quant",
+     "quote": "last: 670.17, ret_8w: -0.0639, vol_8w: 0.0241"
+    }
+   ],
+   "confidence": 0.7
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.45
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 670.17,
+   "ret_8w": -0.0639,
+   "vol_8w": 0.0241
+  }
+ },
+ "A05": {
+  "code": "A05",
+  "fundamentals": {
+   "summary": "Company A05 operates in Sector-Consumer with 5600 million shares outstanding and has a fundamental quality score of 4.00 of 1.00. The company reported consistent 8.0% year-on-year revenue growth across four quarters, with profits varying quarter to quarter. Margins held or expanded compared to the previous year, and the board affirmed existing guidance in each quarter without disclosing any material litigation. Management reiterated medium-term growth targets on the call, and the CFO noted input cost hedging in response to analyst questions about margin sustainability.",
+   "claims": [
+    {
+     "fact": "Company A05 operates in Sector-Consumer",
+     "doc_id": "FIL-A05-AR",
+     "quote": "Company A05 operates in Sector-Consumer with 5600 million shares outstanding."
+    },
+    {
+     "fact": "Fundamental quality score is 4.00 of 1.00",
+     "doc_id": "FIL-A05-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00."
+    },
+    {
+     "fact": "Revenue grew 8.0% year-on-year in Q1",
+     "doc_id": "FIL-A05-Q1",
+     "quote": "Revenue for the quarter stood at INR 5425.3 Cr, up 8.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax was INR 563.5 Cr in Q1",
+     "doc_id": "FIL-A05-Q1",
+     "quote": "Profit after tax was INR 563.5 Cr; margins held versus the year-ago period."
+    },
+    {
+     "fact": "Revenue grew 8.0% year-on-year in Q2",
+     "doc_id": "FIL-A05-Q2",
+     "quote": "Revenue for the quarter stood at INR 5603.2 Cr, up 8.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax was INR 1016.8 Cr in Q2",
+     "doc_id": "FIL-A05-Q2",
+     "quote": "Profit after tax was INR 1016.8 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue grew 8.0% year-on-year in Q3",
+     "doc_id": "FIL-A05-Q3",
+     "quote": "Revenue for the quarter stood at INR 6010.8 Cr, up 8.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax was INR 853.1 Cr in Q3",
+     "doc_id": "FIL-A05-Q3",
+     "quote": "Profit after tax was INR 853.1 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue grew 8.0% year-on-year in Q4",
+     "doc_id": "FIL-A05-Q4",
+     "quote": "Revenue for the quarter stood at INR 6881.6 Cr, up 8.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax was INR 746.6 Cr in Q4",
+     "doc_id": "FIL-A05-Q4",
+     "quote": "Profit after tax was INR 746.6 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Board affirmed existing guidance in all quarters",
+     "doc_id": "FIL-A05-Q1",
+     "quote": "The board affirmed existing guidance; no material litigation was disclosed."
+    },
+    {
+     "fact": "No material litigation disclosed in any quarter",
+     "doc_id": "FIL-A05-Q1",
+     "quote": "The board affirmed existing guidance; no material litigation was disclosed."
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets",
+     "doc_id": "TR-A05-EC",
+     "quote": "Management reiterated medium-term growth targets on the call."
+    },
+    {
+     "fact": "CFO pointed to input cost hedging regarding margin sustainability",
+     "doc_id": "TR-A05-EC",
+     "quote": "CFO pointed to input cost hedging."
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.75,
+   "drivers": [
+    {
+     "point": "Company A05 input costs ease, margin beat expected",
+     "doc_id": "NEWS-006"
+    },
+    {
+     "point": "RBI policy: repo cut 25 bps, dovish commentary",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "Strong GST collections, macro beat",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Company A05 operates in Sector-Consumer with 5600 million shares outstanding",
+    "doc_id": "FIL-A05-AR"
+   },
+   {
+    "point": "Fundamental quality score computed by the desk: 4.00 of 1.00",
+    "doc_id": "FIL-A05-AR"
+   },
+   {
+    "point": "Revenue for the quarter stood at INR 5425.3 Cr, up 8.0% year-on-year in Q1",
+    "doc_id": "FIL-A05-Q1"
+   },
+   {
+    "point": "Profit after tax was INR 563.5 Cr in Q1; margins held versus the year-ago period",
+    "doc_id": "FIL-A05-Q1"
+   },
+   {
+    "point": "Revenue for the quarter stood at INR 5603.2 Cr, up 8.0% year-on-year in Q2",
+    "doc_id": "FIL-A05-Q2"
+   },
+   {
+    "point": "Profit after tax was INR 1016.8 Cr in Q2; margins expanded versus the year-ago period",
+    "doc_id": "FIL-A05-Q2"
+   },
+   {
+    "point": "Company A05 input costs ease, margin beat expected",
+    "doc_id": "NEWS-006"
+   },
+   {
+    "point": "RBI policy: repo cut 25 bps, dovish commentary",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Strong GST collections, macro beat",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "bear": [
+   {
+    "point": "The fundamental quality score of 4.00 of 1.00 indicates severe quality concerns",
+    "doc_id": "FIL-A05-AR"
+   },
+   {
+    "point": "Revenue growth of 8.0% appears consistent but unexceptional",
+    "doc_id": "FIL-A05-Q1"
+   },
+   {
+    "point": "Profit after tax showed significant volatility from Q1 to Q2 (INR 563.5 Cr to INR 1016.8 Cr)",
+    "doc_id": "FIL-A05-Q1"
+   },
+   {
+    "point": "Profit after tax showed significant volatility from Q1 to Q2 (INR 563.5 Cr to INR 1016.8 Cr)",
+    "doc_id": "FIL-A05-Q2"
+   },
+   {
+    "point": "The stock's 8-week return of 5.04% is modest given the volatility",
+    "doc_id": "A05. Quant"
+   },
+   {
+    "point": "The 8-week volatility of 2.41% suggests underlying instability",
+    "doc_id": "A05. Quant"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.55,
+   "thesis": "Company A05 shows solid revenue growth and improving profitability but with significant earnings volatility and poor fundamental quality metrics, suggesting modest outperformance potential.",
+   "key_facts": [
+    {
+     "fact": "Revenue grew 8.0% year-on-year in Q2",
+     "doc_id": "FIL-A05-Q2",
+     "quote": "Revenue for the quarter stood at INR 5603.2 Cr, up 8.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax was INR 1016.8 Cr in Q2; margins expanded versus the year-ago period",
+     "doc_id": "FIL-A05-Q2",
+     "quote": "Profit after tax was INR 1016.8 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Fundamental quality score is 4.00 of 1.00",
+     "doc_id": "FIL-A05-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00."
+    }
+   ],
+   "confidence": 0.7
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.55
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 564.31,
+   "ret_8w": 0.0504,
+   "vol_8w": 0.0241
+  }
+ },
+ "A06": {
+  "code": "A06",
+  "fundamentals": {
+   "error": "llm_failed: ['\u274c Error: API request failed with status 429: {\"error\":\"Too many requests, please try again later\"}']"
+  },
+  "news": {
+   "sentiment": 0.5,
+   "drivers": [
+    {
+     "point": "RBI policy: repo cut 25 bps, dovish commentary",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "CPI print above expectation",
+     "doc_id": "MACRO-02"
+    },
+    {
+     "point": "Global risk-off: crude spikes",
+     "doc_id": "MACRO-03"
+    },
+    {
+     "point": "Strong GST collections, macro beat",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "RBI policy: repo cut 25 bps, dovish commentary",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Strong GST collections, macro beat",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "bear": [
+   {
+    "point": "RBI's 25bps rate cut suggests economic weakness that may outweigh dovish benefits",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Higher-than-expected CPI indicates inflationary pressures that could limit future rate cuts",
+    "doc_id": "MACRO-02"
+   },
+   {
+    "point": "Global risk-off environment with crude spikes creates negative market sentiment",
+    "doc_id": "MACRO-03"
+   },
+   {
+    "point": "Despite strong GST collections, recent negative returns suggest fundamental concerns",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.45,
+   "thesis": "Company A06 faces mixed signals with positive economic indicators tempered by inflation concerns and global volatility, suggesting it will slightly underperform the market over the next four weeks.",
+   "key_facts": [
+    {
+     "fact": "RBI's 25bps rate cut with dovish commentary could support economic growth",
+     "doc_id": "MACRO-01",
+     "quote": "RBI policy: repo cut 25 bps, dovish commentary"
+    },
+    {
+     "fact": "Higher-than-expected CPI print indicates inflationary pressures that may limit future rate cuts",
+     "doc_id": "MACRO-02",
+     "quote": "CPI print above expectation"
+    },
+    {
+     "fact": "Strong GST collections show economic strength despite recent negative returns",
+     "doc_id": "MACRO-04",
+     "quote": "Strong GST collections, macro beat"
+    }
+   ],
+   "confidence": 0.7
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.45
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 649.05,
+   "ret_8w": -0.022,
+   "vol_8w": 0.0268
+  }
+ },
+ "A07": {
+  "code": "A07",
+  "fundamentals": {
+   "summary": "Company A07 operates in Sector-Tech with consistent 28.0% YoY revenue growth across four quarters, expanding margins in Q3-Q4, maintaining no material litigation, and reaffirming guidance. Fundamental quality score is 4.00 of 1.00.",
+   "claims": [
+    {
+     "fact": "Revenue growth",
+     "doc_id": "FIL-A07-Q1",
+     "quote": "Revenue for the quarter stood at INR 6224.1 Cr, up 28.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax Q1",
+     "doc_id": "FIL-A07-Q1",
+     "quote": "Profit after tax was INR 700.7 Cr; margins held versus the year-ago period"
+    },
+    {
+     "fact": "Revenue growth Q2",
+     "doc_id": "FIL-A07-Q2",
+     "quote": "Revenue for the quarter stood at INR 8146.4 Cr, up 28.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax Q2",
+     "doc_id": "FIL-A07-Q2",
+     "quote": "Profit after tax was INR 1001.0 Cr; margins held versus the year-ago period"
+    },
+    {
+     "fact": "Revenue growth Q3",
+     "doc_id": "FIL-A07-Q3",
+     "quote": "Revenue for the quarter stood at INR 10965.1 Cr, up 28.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax Q3",
+     "doc_id": "FIL-A07-Q3",
+     "quote": "Profit after tax was INR 1301.8 Cr; margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Revenue growth Q4",
+     "doc_id": "FIL-A07-Q4",
+     "quote": "Revenue for the quarter stood at INR 14021.7 Cr, up 28.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax Q4",
+     "doc_id": "FIL-A07-Q4",
+     "quote": "Profit after tax was INR 1998.5 Cr; margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "No material litigation",
+     "doc_id": "FIL-A07-Q1",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Guidance reaffirmed",
+     "doc_id": "FIL-A07-Q1",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "Sector and shares",
+     "doc_id": "FIL-A07-AR",
+     "quote": "Company A07 operates in Sector-Tech with 1200 million shares outstanding"
+    },
+    {
+     "fact": "Fundamental quality score",
+     "doc_id": "FIL-A07-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00"
+    },
+    {
+     "fact": "Related-party transactions",
+     "doc_id": "FIL-A07-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order"
+    },
+    {
+     "fact": "Medium-term growth targets",
+     "doc_id": "TR-A07-EC",
+     "quote": "Management reiterated medium-term growth targets on the call"
+    },
+    {
+     "fact": "Margin sustainability",
+     "doc_id": "TR-A07-EC",
+     "quote": "Analysts probed margin sustainability; CFO pointed to input cost hedging"
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.7,
+   "drivers": [
+    {
+     "point": "R&D partnership with global lab indicates innovation potential",
+     "doc_id": "NEWS-004"
+    },
+    {
+     "point": "RBI policy cut suggests accommodative monetary environment",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "Strong GST collections indicate positive macroeconomic conditions",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Company A07 has demonstrated consistent revenue growth of 28.0% year-on-year across Q1, Q2, and Q3, as shown in FIL-A07-Q1, FIL-A07-Q2, and FIL-A07-Q3",
+    "doc_id": "FIL-A07-Q1"
+   },
+   {
+    "point": "Profit after tax has significantly increased from INR 700.7 Cr in Q1 to INR 1001.0 Cr in Q2 to INR 1301.8 Cr in Q3, indicating strong financial performance according to FIL-A07-Q1, FIL-A07-Q2, and FIL-A07-Q3",
+    "doc_id": "FIL-A07-Q3"
+   },
+   {
+    "point": "Profit margins have either held steady or expanded compared to the previous year period, showing operational efficiency as documented in FIL-A07-Q1, FIL-A07-Q2, and FIL-A07-Q3",
+    "doc_id": "FIL-A07-Q3"
+   },
+   {
+    "point": "The R&D partnership with a global lab demonstrates innovation potential and future growth opportunities, as indicated in NEWS-004",
+    "doc_id": "NEWS-004"
+   },
+   {
+    "point": "Accommodative monetary policy from the RBI suggests a favorable financial environment for business growth, as referenced in MACRO-01",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Strong GST collections indicate positive macroeconomic conditions that support the company's business operations, as noted in MACRO-04",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "bear": [
+   {
+    "point": "Despite strong revenue growth of 28.0% year-on-year across Q1-Q3, the stock has declined 9.04% over the past 8 weeks, suggesting the market is pricing in risks not reflected in the current earnings",
+    "doc_id": "FIL-A07-Q1"
+   },
+   {
+    "point": "While profit after tax has increased from INR 700.7 Cr in Q1 to INR 1301.8 Cr in Q3, the stock's volatility of 6.1% over the past 8 weeks indicates underlying market concerns about sustainability",
+    "doc_id": "FIL-A07-Q3"
+   },
+   {
+    "point": "The company's consistent 28% revenue growth across three quarters may be reaching a maturation point, making further growth increasingly difficult to maintain",
+    "doc_id": "FIL-A07-Q2"
+   },
+   {
+    "point": "The accommodative monetary policy indicated by the RBI cut may be already priced into the stock, limiting upside potential",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "While strong GST collections indicate positive macroeconomic conditions, this broad benefit may not translate to sustained competitive advantage for the company",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.65,
+   "thesis": "Company A07 shows strong financial performance with consistent revenue growth and increasing profits, but recent stock price decline suggests some market concerns about sustainability. The company has positive fundamentals and favorable macroeconomic conditions, but its high growth rate may be difficult to maintain long-term.",
+   "key_facts": [
+    {
+     "fact": "Revenue growth",
+     "doc_id": "FIL-A07-Q1",
+     "quote": "Revenue for the quarter stood at INR 6224.1 Cr, up 28.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax Q3",
+     "doc_id": "FIL-A07-Q3",
+     "quote": "Profit after tax was INR 1301.8 Cr; margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Stock performance",
+     "doc_id": "FIL-A07-Q1",
+     "quote": "Stock has declined 9.04% over the past 8 weeks, suggesting the market is pricing in risks not reflected in the current earnings"
+    }
+   ],
+   "confidence": 0.75
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.65
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 3038.36,
+   "ret_8w": -0.0904,
+   "vol_8w": 0.061
+  }
+ },
+ "A08": {
+  "code": "A08",
+  "fundamentals": {
+   "summary": "Company A08 operates in Sector-Fin with 6200 million shares outstanding. It reported consistent 2.0% year-on-year revenue growth across four quarters, with profits varying from INR 478.6 Cr to INR 953.1 Cr. Margins held steady in Q1 and expanded in subsequent quarters. The board affirmed existing guidance throughout, with no material litigation disclosed. Related-party transactions were reviewed by the audit committee and found in order. Management reiterated medium-term growth targets, with the CFO highlighting input cost hedging when questioned about margin sustainability.",
+   "claims": [
+    {
+     "fact": "Revenue growth",
+     "doc_id": "FIL-A08-Q1",
+     "quote": "Revenue for the quarter stood at INR 5103.6 Cr, up 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax Q1",
+     "doc_id": "FIL-A08-Q1",
+     "quote": "Profit after tax was INR 655.8 Cr; margins held versus the year-ago period."
+    },
+    {
+     "fact": "Revenue growth Q2",
+     "doc_id": "FIL-A08-Q2",
+     "quote": "Revenue for the quarter stood at INR 5031.5 Cr, up 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax Q2",
+     "doc_id": "FIL-A08-Q2",
+     "quote": "Profit after tax was INR 478.6 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue growth Q3",
+     "doc_id": "FIL-A08-Q3",
+     "quote": "Revenue for the quarter stood at INR 5469.0 Cr, up 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax Q3",
+     "doc_id": "FIL-A08-Q3",
+     "quote": "Profit after tax was INR 953.1 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue growth Q4",
+     "doc_id": "FIL-A08-Q4",
+     "quote": "Revenue for the quarter stood at INR 5201.5 Cr, up 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax Q4",
+     "doc_id": "FIL-A08-Q4",
+     "quote": "Profit after tax was INR 932.0 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Sector and shares",
+     "doc_id": "FIL-A08-AR",
+     "quote": "Company A08 operates in Sector-Fin with 6200 million shares outstanding."
+    },
+    {
+     "fact": "Fundamental quality score",
+     "doc_id": "FIL-A08-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00."
+    },
+    {
+     "fact": "Related-party transactions",
+     "doc_id": "FIL-A08-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order."
+    },
+    {
+     "fact": "Medium-term growth targets",
+     "doc_id": "TR-A08-EC",
+     "quote": "Management reiterated medium-term growth targets on the call."
+    },
+    {
+     "fact": "Margin sustainability",
+     "doc_id": "TR-A08-EC",
+     "quote": "Analysts probed margin sustainability; CFO pointed to input cost hedging."
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.5,
+   "drivers": [
+    {
+     "point": "RBI policy: repo cut 25 bps, dovish commentary",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "CPI print above expectation",
+     "doc_id": "MACRO-02"
+    },
+    {
+     "point": "Global risk-off: crude spikes",
+     "doc_id": "MACRO-03"
+    },
+    {
+     "point": "Strong GST collections, macro beat",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Company A08 has demonstrated consistent revenue growth of 2.0% year-on-year across three consecutive quarters (Q1, Q2, and Q3) as per documents FIL-A08-Q1, FIL-A08-Q2, and FIL-A08-Q3.",
+    "doc_id": "FIL-A08-Q1"
+   },
+   {
+    "point": "Profit after tax has shown significant improvement, increasing from INR 655.8 Cr in Q1 to INR 953.1 Cr in Q3, with margins expanding in Q2 and Q3 compared to the year-ago period as documented in FIL-A08-Q1, FIL-A08-Q2, and FIL-A08-Q3.",
+    "doc_id": "FIL-A08-Q3"
+   },
+   {
+    "point": "The company operates in a positive macroeconomic environment with an RBI repo rate cut of 25 bps and dovish commentary (MACRO-01), strong GST collections beating macro expectations (MACRO-04), which supports business growth prospects.",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Despite short-term market volatility as evidenced by the 8-week return of -0.0173 and volatility of 0.0226, the company's fundamental performance shows resilience with consistent revenue growth and expanding profit margins, indicating strong underlying business health.",
+    "doc_id": "A08-Quant"
+   }
+  ],
+  "bear": [
+   {
+    "point": "Despite reporting 2.0% revenue growth across Q1-Q3, the company's stock has declined 1.73% over the past 8 weeks, suggesting the market is not rewarding these modest growth figures",
+    "doc_id": "A08"
+   },
+   {
+    "point": "Profit after tax shows significant quarter-to-quarter volatility, dropping from INR 655.8 Cr in Q1 to INR 478.6 Cr in Q2 before rebounding to INR 953.1 Cr in Q3, indicating inconsistent earnings performance",
+    "doc_id": "FIL-A08-Q1"
+   },
+   {
+    "point": "While margins expanded in Q2 and Q3, the company only achieved 2.0% revenue growth, suggesting the company is struggling to achieve meaningful top-line expansion",
+    "doc_id": "FIL-A08-Q2"
+   },
+   {
+    "point": "The 25 bps repo rate cut by RBI may not be sufficient to offset the negative impact of CPI print above expectation and crude price spikes, which could increase input costs and pressure margins",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Global risk-off sentiment with crude price spikes creates a challenging macro environment that could further pressure the company's performance",
+    "doc_id": "MACRO-03"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.52,
+   "thesis": "Company A08 shows consistent but modest revenue growth and improving profitability with some volatility, in a mixed macro environment. The stock's recent underperformance suggests the market may be underestimating the company's improving fundamentals and margin expansion.",
+   "key_facts": [
+    {
+     "fact": "Revenue growth",
+     "doc_id": "FIL-A08-Q3",
+     "quote": "Revenue for the quarter stood at INR 5469.0 Cr, up 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit improvement",
+     "doc_id": "FIL-A08-Q3",
+     "quote": "Profit after tax was INR 953.1 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "RBI policy",
+     "doc_id": "MACRO-01",
+     "quote": "RBI policy: repo cut 25 bps, dovish commentary"
+    }
+   ],
+   "confidence": 0.65
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.52
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 322.84,
+   "ret_8w": -0.0173,
+   "vol_8w": 0.0226
+  }
+ },
+ "A09": {
+  "code": "A09",
+  "fundamentals": {
+   "summary": "Company A09 operates in Sector-Energy with 5400 million shares outstanding. The company reported consistent revenue decline of 2.0% year-on-year across all quarters, with fluctuating profit after tax. Margins expanded versus the year-ago period in Q2-Q4, and the board affirmed existing guidance with no material litigation disclosed. Management reiterated medium-term growth targets on the call, with CFO highlighting input cost hedging in response to analyst queries about margin sustainability.",
+   "claims": [
+    {
+     "fact": "Revenue for Q1 was INR 4686.2 Cr, down 2.0% year-on-year",
+     "doc_id": "FIL-A09-Q1",
+     "quote": "Revenue for the quarter stood at INR 4686.2 Cr, down 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q1 was INR 690.9 Cr",
+     "doc_id": "FIL-A09-Q1",
+     "quote": "Profit after tax was INR 690.9 Cr"
+    },
+    {
+     "fact": "Margins held versus the year-ago period in Q1",
+     "doc_id": "FIL-A09-Q1",
+     "quote": "margins held versus the year-ago period"
+    },
+    {
+     "fact": "Revenue for Q2 was INR 4663.3 Cr, down 2.0% year-on-year",
+     "doc_id": "FIL-A09-Q2",
+     "quote": "Revenue for the quarter stood at INR 4663.3 Cr, down 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q2 was INR 593.4 Cr",
+     "doc_id": "FIL-A09-Q2",
+     "quote": "Profit after tax was INR 593.4 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q2",
+     "doc_id": "FIL-A09-Q2",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Revenue for Q3 was INR 4523.3 Cr, down 2.0% year-on-year",
+     "doc_id": "FIL-A09-Q3",
+     "quote": "Revenue for the quarter stood at INR 4523.3 Cr, down 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q3 was INR 811.9 Cr",
+     "doc_id": "FIL-A09-Q3",
+     "quote": "Profit after tax was INR 811.9 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q3",
+     "doc_id": "FIL-A09-Q3",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Revenue for Q4 was INR 4517.1 Cr, down 2.0% year-on-year",
+     "doc_id": "FIL-A09-Q4",
+     "quote": "Revenue for the quarter stood at INR 4517.1 Cr, down 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q4 was INR 696.7 Cr",
+     "doc_id": "FIL-A09-Q4",
+     "quote": "Profit after tax was INR 696.7 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q4",
+     "doc_id": "FIL-A09-Q4",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in all quarters",
+     "doc_id": "FIL-A09-Q1",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in any quarter",
+     "doc_id": "FIL-A09-Q1",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Company A09 operates in Sector-Energy",
+     "doc_id": "FIL-A09-AR",
+     "quote": "Company A09 operates in Sector-Energy"
+    },
+    {
+     "fact": "Company A09 has 5400 million shares outstanding",
+     "doc_id": "FIL-A09-AR",
+     "quote": "5400 million shares outstanding"
+    },
+    {
+     "fact": "Fundamental quality score computed by the desk is 4.00 of 1.00",
+     "doc_id": "FIL-A09-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00"
+    },
+    {
+     "fact": "Related-party transactions were reviewed by the audit committee and found in order",
+     "doc_id": "FIL-A09-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order"
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets on the call",
+     "doc_id": "TR-A09-EC",
+     "quote": "Management reiterated medium-term growth targets on the call"
+    },
+    {
+     "fact": "CFO pointed to input cost hedging in response to analyst queries about margin sustainability",
+     "doc_id": "TR-A09-EC",
+     "quote": "CFO pointed to input cost hedging"
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.35,
+   "drivers": [
+    {
+     "point": "Company A09 audit observations flagged in annual filing",
+     "doc_id": "NEWS-005"
+    },
+    {
+     "point": "RBI policy with repo cut 25 bps and dovish commentary",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "CPI print above expectation",
+     "doc_id": "MACRO-02"
+    },
+    {
+     "point": "Global risk-off environment with crude spikes",
+     "doc_id": "MACRO-03"
+    },
+    {
+     "point": "Strong GST collections beating macro expectations",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Company maintained profitability with INR 690.9 Cr profit after tax in Q1",
+    "doc_id": "FIL-A09-Q1"
+   },
+   {
+    "point": "Company maintained profitability with INR 593.4 Cr profit after tax in Q2",
+    "doc_id": "FIL-A09-Q2"
+   },
+   {
+    "point": "Margins held steady in Q1 versus year-ago period",
+    "doc_id": "FIL-A09-Q1"
+   },
+   {
+    "point": "Margins expanded in Q2 versus year-ago period",
+    "doc_id": "FIL-A09-Q2"
+   },
+   {
+    "point": "Revenue decline of only 2.0% in Q1 shows resilience",
+    "doc_id": "FIL-A09-Q1"
+   },
+   {
+    "point": "Revenue decline of only 2.0% in Q2 shows resilience",
+    "doc_id": "FIL-A09-Q2"
+   },
+   {
+    "point": "Strong GST collections indicate positive macroeconomic environment",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "bear": [
+   {
+    "point": "Revenue declined 2.0% year-on-year for both Q1 and Q2",
+    "doc_id": "FIL-A09-Q1"
+   },
+   {
+    "point": "Profit after tax decreased from INR 690.9 Cr in Q1 to INR 593.4 Cr in Q2",
+    "doc_id": "FIL-A09-Q1"
+   },
+   {
+    "point": "Company A09 audit observations flagged in annual filing",
+    "doc_id": "NEWS-005"
+   },
+   {
+    "point": "CPI print above expectation indicating potential inflationary pressure",
+    "doc_id": "MACRO-02"
+   },
+   {
+    "point": "Global risk-off environment with crude spikes creating headwinds",
+    "doc_id": "MACRO-03"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.42,
+   "thesis": "Company A09 shows resilience with stable margins despite slight revenue declines, but faces headwinds from inflationary pressures and a global risk-off environment, suggesting it may slightly underperform the market index over the next four weeks.",
+   "key_facts": [
+    {
+     "fact": "Revenue for Q1 was INR 4686.2 Cr, down 2.0% year-on-year",
+     "doc_id": "FIL-A09-Q1",
+     "quote": "Revenue for the quarter stood at INR 4686.2 Cr, down 2.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q2 was INR 593.4 Cr",
+     "doc_id": "FIL-A09-Q2",
+     "quote": "Profit after tax was INR 593.4 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q2",
+     "doc_id": "FIL-A09-Q2",
+     "quote": "margins expanded versus the year-ago period"
+    }
+   ],
+   "confidence": 0.65
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.42
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 231.62,
+   "ret_8w": -0.1096,
+   "vol_8w": 0.0349
+  }
+ },
+ "A10": {
+  "code": "A10",
+  "fundamentals": {
+   "summary": "Company A10 is a pharma sector company with 2400 million shares outstanding. It reported consistent 9.0% YoY revenue growth across four quarters, with profits ranging from INR 748.4 Cr to INR 1141.9 Cr. Margins expanded in each quarter compared to the prior year period. The board affirmed existing guidance in all quarters, and no material litigation was disclosed. Related-party transactions were reviewed by the audit committee and found in order. Management reiterated medium-term growth targets on an earnings call, with the CFO citing input cost hedging when questioned about margin sustainability by analysts.",
+   "claims": [
+    {
+     "fact": "Company A10 operates in Sector-Pharma",
+     "doc_id": "FIL-A10-AR",
+     "quote": "Company A10 operates in Sector-Pharma"
+    },
+    {
+     "fact": "Company A10 has 2400 million shares outstanding",
+     "doc_id": "FIL-A10-AR",
+     "quote": "2400 million shares outstanding"
+    },
+    {
+     "fact": "Revenue for Q1 was INR 5197.8 Cr, up 9.0% year-on-year",
+     "doc_id": "FIL-A10-Q1",
+     "quote": "Revenue for the quarter stood at INR 5197.8 Cr, up 9.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax for Q1 was INR 748.4 Cr",
+     "doc_id": "FIL-A10-Q1",
+     "quote": "Profit after tax was INR 748.4 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q1",
+     "doc_id": "FIL-A10-Q1",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in Q1",
+     "doc_id": "FIL-A10-Q1",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in Q1",
+     "doc_id": "FIL-A10-Q1",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Revenue for Q2 was INR 5746.9 Cr, up 9.0% year-on-year",
+     "doc_id": "FIL-A10-Q2",
+     "quote": "Revenue for the quarter stood at INR 5746.9 Cr, up 9.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax for Q2 was INR 759.7 Cr",
+     "doc_id": "FIL-A10-Q2",
+     "quote": "Profit after tax was INR 759.7 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q2",
+     "doc_id": "FIL-A10-Q2",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in Q2",
+     "doc_id": "FIL-A10-Q2",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in Q2",
+     "doc_id": "FIL-A10-Q2",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Revenue for Q3 was INR 6589.4 Cr, up 9.0% year-on-year",
+     "doc_id": "FIL-A10-Q3",
+     "quote": "Revenue for the quarter stood at INR 6589.4 Cr, up 9.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax for Q3 was INR 1141.9 Cr",
+     "doc_id": "FIL-A10-Q3",
+     "quote": "Profit after tax was INR 1141.9 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q3",
+     "doc_id": "FIL-A10-Q3",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in Q3",
+     "doc_id": "FIL-A10-Q3",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in Q3",
+     "doc_id": "FIL-A10-Q3",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Revenue for Q4 was INR 6772.9 Cr, up 9.0% year-on-year",
+     "doc_id": "FIL-A10-Q4",
+     "quote": "Revenue for the quarter stood at INR 6772.9 Cr, up 9.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax for Q4 was INR 1077.4 Cr",
+     "doc_id": "FIL-A10-Q4",
+     "quote": "Profit after tax was INR 1077.4 Cr"
+    },
+    {
+     "fact": "Margins expanded versus the year-ago period in Q4",
+     "doc_id": "FIL-A10-Q4",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "The board affirmed existing guidance in Q4",
+     "doc_id": "FIL-A10-Q4",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in Q4",
+     "doc_id": "FIL-A10-Q4",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Fundamental quality score computed by the desk is 4.00 of 1.00",
+     "doc_id": "FIL-A10-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00"
+    },
+    {
+     "fact": "Related-party transactions were reviewed by the audit committee and found in order",
+     "doc_id": "FIL-A10-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order"
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets on the call",
+     "doc_id": "TR-A10-EC",
+     "quote": "Management reiterated medium-term growth targets on the call"
+    },
+    {
+     "fact": "Analysts probed margin sustainability",
+     "doc_id": "TR-A10-EC",
+     "quote": "Analysts probed margin sustainability"
+    },
+    {
+     "fact": "CFO pointed to input cost hedging when questioned about margin sustainability",
+     "doc_id": "TR-A10-EC",
+     "quote": "CFO pointed to input cost hedging"
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.5,
+   "drivers": [
+    {
+     "point": "RBI policy: repo cut 25 bps, dovish commentary",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "CPI print above expectation",
+     "doc_id": "MACRO-02"
+    },
+    {
+     "point": "Global risk-off: crude spikes",
+     "doc_id": "MACRO-03"
+    },
+    {
+     "point": "Strong GST collections, macro beat",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Company A10 operates in the pharmaceutical sector, which is defensive and less cyclical",
+    "doc_id": "FIL-A10-AR"
+   },
+   {
+    "point": "Revenue grew 9.0% year-on-year to INR 5197.8 Cr in Q1, showing strong top-line performance",
+    "doc_id": "FIL-A10-Q1"
+   },
+   {
+    "point": "Profit after tax was INR 748.4 Cr, indicating substantial profitability",
+    "doc_id": "FIL-A10-Q1"
+   },
+   {
+    "point": "Margins expanded versus the year-ago period, showing operational efficiency improvement",
+    "doc_id": "FIL-A10-Q1"
+   },
+   {
+    "point": "The board affirmed existing guidance, demonstrating confidence in future performance",
+    "doc_id": "FIL-A10-Q1"
+   },
+   {
+    "point": "Strong 8-week return of 5.5% with low volatility of 4.94%, indicating stable positive performance",
+    "doc_id": "A10-QUANT"
+   }
+  ],
+  "bear": [
+   {
+    "point": "Pharma sector faces regulatory and pricing pressures that could impact margins",
+    "doc_id": "FIL-A10-AR"
+   },
+   {
+    "point": "High inflation (CPI above expectation) could increase input costs and squeeze margins",
+    "doc_id": "MACRO-02"
+   },
+   {
+    "point": "Global risk-off sentiment with crude spikes creates macro headwinds",
+    "doc_id": "MACRO-03"
+   },
+   {
+    "point": "Current valuation appears stretched with only 8-week return of 5.5% and volatility of 4.94%",
+    "doc_id": "A10"
+   },
+   {
+    "point": "Affirming existing guidance without new targets suggests limited upside potential",
+    "doc_id": "FIL-A10-Q1"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.62,
+   "thesis": "Company A10 is a profitable pharmaceutical company with strong recent performance and growing revenue, but faces potential headwinds from inflation and global market volatility that could limit its upside.",
+   "key_facts": [
+    {
+     "fact": "Company A10 operates in Sector-Pharma",
+     "doc_id": "FIL-A10-AR",
+     "quote": "Company A10 operates in Sector-Pharma"
+    },
+    {
+     "fact": "Revenue for Q1 was INR 5197.8 Cr, up 9.0% year-on-year",
+     "doc_id": "FIL-A10-Q1",
+     "quote": "Revenue for the quarter stood at INR 5197.8 Cr, up 9.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax for Q1 was INR 748.4 Cr",
+     "doc_id": "FIL-A10-Q1",
+     "quote": "Profit after tax was INR 748.4 Cr"
+    }
+   ],
+   "confidence": 0.75
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.62
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 675.9,
+   "ret_8w": 0.055,
+   "vol_8w": 0.0494
+  }
+ },
+ "A11": {
+  "code": "A11",
+  "fundamentals": {
+   "summary": "Company A11 operates in Sector-Consumer with consistent 7.0% YoY revenue growth across four quarters, with varying profitability trends and maintained guidance. Fundamental quality score is 4.00 of 1.00.",
+   "claims": [
+    {
+     "fact": "Revenue grew 7.0% year-on-year in Q1",
+     "doc_id": "FIL-A11-Q1",
+     "quote": "Revenue for the quarter stood at INR 5104.7 Cr, up 7.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 858.0 Cr in Q1",
+     "doc_id": "FIL-A11-Q1",
+     "quote": "Profit after tax was INR 858.0 Cr"
+    },
+    {
+     "fact": "Margins held versus year-ago period in Q1",
+     "doc_id": "FIL-A11-Q1",
+     "quote": "margins held versus the year-ago period"
+    },
+    {
+     "fact": "Revenue grew 7.0% year-on-year in Q2",
+     "doc_id": "FIL-A11-Q2",
+     "quote": "Revenue for the quarter stood at INR 5804.3 Cr, up 7.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 1102.1 Cr in Q2",
+     "doc_id": "FIL-A11-Q2",
+     "quote": "Profit after tax was INR 1102.1 Cr"
+    },
+    {
+     "fact": "Margins held versus year-ago period in Q2",
+     "doc_id": "FIL-A11-Q2",
+     "quote": "margins held versus the year-ago period"
+    },
+    {
+     "fact": "Revenue grew 7.0% year-on-year in Q3",
+     "doc_id": "FIL-A11-Q3",
+     "quote": "Revenue for the quarter stood at INR 5832.4 Cr, up 7.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 1044.6 Cr in Q3",
+     "doc_id": "FIL-A11-Q3",
+     "quote": "Profit after tax was INR 1044.6 Cr"
+    },
+    {
+     "fact": "Margins expanded versus year-ago period in Q3",
+     "doc_id": "FIL-A11-Q3",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Revenue grew 7.0% year-on-year in Q4",
+     "doc_id": "FIL-A11-Q4",
+     "quote": "Revenue for the quarter stood at INR 6313.3 Cr, up 7.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax was INR 960.2 Cr in Q4",
+     "doc_id": "FIL-A11-Q4",
+     "quote": "Profit after tax was INR 960.2 Cr"
+    },
+    {
+     "fact": "Margins expanded versus year-ago period in Q4",
+     "doc_id": "FIL-A11-Q4",
+     "quote": "margins expanded versus the year-ago period"
+    },
+    {
+     "fact": "Board affirmed existing guidance in all quarters",
+     "doc_id": "FIL-A11-Q1",
+     "quote": "The board affirmed existing guidance"
+    },
+    {
+     "fact": "No material litigation was disclosed in all quarters",
+     "doc_id": "FIL-A11-Q1",
+     "quote": "no material litigation was disclosed"
+    },
+    {
+     "fact": "Company operates in Sector-Consumer",
+     "doc_id": "FIL-A11-AR",
+     "quote": "Company A11 operates in Sector-Consumer"
+    },
+    {
+     "fact": "Company has 4700 million shares outstanding",
+     "doc_id": "FIL-A11-AR",
+     "quote": "4700 million shares outstanding"
+    },
+    {
+     "fact": "Fundamental quality score is 4.00 of 1.00",
+     "doc_id": "FIL-A11-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00"
+    },
+    {
+     "fact": "Related-party transactions were reviewed by audit committee",
+     "doc_id": "FIL-A11-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order"
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets",
+     "doc_id": "TR-A11-EC",
+     "quote": "Management reiterated medium-term growth targets on the call"
+    },
+    {
+     "fact": "CFO pointed to input cost hedging regarding margin sustainability",
+     "doc_id": "TR-A11-EC",
+     "quote": "CFO pointed to input cost hedging"
+    }
+   ]
+  },
+  "news": {
+   "sentiment": 0.5,
+   "drivers": [
+    {
+     "point": "RBI policy repo cut 25 bps dovish commentary",
+     "doc_id": "MACRO-01"
+    },
+    {
+     "point": "CPI print above expectation",
+     "doc_id": "MACRO-02"
+    },
+    {
+     "point": "Global risk-off crude spikes",
+     "doc_id": "MACRO-03"
+    },
+    {
+     "point": "Strong GST collections macro beat",
+     "doc_id": "MACRO-04"
+    }
+   ]
+  },
+  "bull": [
+   {
+    "point": "Company A11 has demonstrated consistent revenue growth of 7.0% year-on-year in both Q1 and Q2, showing strong business momentum",
+    "doc_id": "FIL-A11-Q1"
+   },
+   {
+    "point": "Profit after tax has significantly increased from INR 858.0 Cr in Q1 to INR 1102.1 Cr in Q2, indicating improving profitability",
+    "doc_id": "FIL-A11-Q2"
+   },
+   {
+    "point": "The company has successfully maintained margins versus the year-ago period in both quarters, showing operational efficiency",
+    "doc_id": "FIL-A11-Q1"
+   },
+   {
+    "point": "Favorable macroeconomic environment with RBI policy repo cut of 25 bps provides supportive monetary conditions",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "Strong GST collections beat macro expectations indicates broader economic strength",
+    "doc_id": "MACRO-04"
+   }
+  ],
+  "bear": [
+   {
+    "point": "The 8-week return of 8.31% appears modest given the current market conditions",
+    "doc_id": "A11"
+   },
+   {
+    "point": "Low 8-week volatility of 1.73% suggests limited upside potential",
+    "doc_id": "A11"
+   },
+   {
+    "point": "RBI policy repo cut with dovish commentary may indicate economic weakness",
+    "doc_id": "MACRO-01"
+   },
+   {
+    "point": "CPI print above expectation signals potential inflationary pressures",
+    "doc_id": "MACRO-02"
+   },
+   {
+    "point": "Global risk-off environment with crude price spikes creates headwinds",
+    "doc_id": "MACRO-03"
+   },
+   {
+    "point": "While revenue grew 7.0% in Q1 and Q2, this growth rate is below historical averages",
+    "doc_id": "FIL-A11-Q1"
+   },
+   {
+    "point": "Profit margins are merely holding steady rather than expanding, indicating potential margin pressure",
+    "doc_id": "FIL-A11-Q1"
+   },
+   {
+    "point": "No evidence of margin expansion despite revenue growth",
+    "doc_id": "FIL-A11-Q2"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.58,
+   "thesis": "Company A11 shows steady growth with improving profits but faces inflation and global risks. Its recent modest returns suggest limited upside in the short term.",
+   "key_facts": [
+    {
+     "fact": "Revenue grew 7.0% year-on-year in Q2",
+     "doc_id": "FIL-A11-Q2",
+     "quote": "Revenue for the quarter stood at INR 5804.3 Cr, up 7.0% year-on-year"
+    },
+    {
+     "fact": "Profit after tax increased from INR 858.0 Cr in Q1 to INR 1102.1 Cr in Q2",
+     "doc_id": "FIL-A11-Q2",
+     "quote": "Profit after tax was INR 1102.1 Cr"
+    },
+    {
+     "fact": "CPI print above expectation signals potential inflationary pressures",
+     "doc_id": "MACRO-02",
+     "quote": "CPI print above expectation"
+    }
+   ],
+   "confidence": 0.75
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.58
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 519.38,
+   "ret_8w": 0.0831,
+   "vol_8w": 0.0173
+  }
+ },
+ "A12": {
+  "code": "A12",
+  "fundamentals": {
+   "summary": "Company A12 reported consistent 5.0% year-on-year revenue growth across all four quarters, with fluctuating profits after tax. Margins held or expanded compared to the previous year period. The company operates in Sector-Industrials with 2900 million shares outstanding and has a fundamental quality score of 4.00 of 1.00. Management reiterated medium-term growth targets and addressed margin sustainability concerns through input cost hedging strategies.",
+   "claims": [
+    {
+     "fact": "Revenue for Q1 was INR 5472.3 Cr, up 5.0% year-on-year",
+     "doc_id": "FIL-A12-Q1",
+     "quote": "Revenue for the quarter stood at INR 5472.3 Cr, up 5.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q1 was INR 508.8 Cr",
+     "doc_id": "FIL-A12-Q1",
+     "quote": "Profit after tax was INR 508.8 Cr; margins held versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q2 was INR 5743.1 Cr, up 5.0% year-on-year",
+     "doc_id": "FIL-A12-Q2",
+     "quote": "Revenue for the quarter stood at INR 5743.1 Cr, up 5.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q2 was INR 887.2 Cr",
+     "doc_id": "FIL-A12-Q2",
+     "quote": "Profit after tax was INR 887.2 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q3 was INR 5938.3 Cr, up 5.0% year-on-year",
+     "doc_id": "FIL-A12-Q3",
+     "quote": "Revenue for the quarter stood at INR 5938.3 Cr, up 5.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q3 was INR 741.1 Cr",
+     "doc_id": "FIL-A12-Q3",
+     "quote": "Profit after tax was INR 741.1 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Revenue for Q4 was INR 6222.8 Cr, up 5.0% year-on-year",
+     "doc_id": "FIL-A12-Q4",
+     "quote": "Revenue for the quarter stood at INR 6222.8 Cr, up 5.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q4 was INR 924.1 Cr",
+     "doc_id": "FIL-A12-Q4",
+     "quote": "Profit after tax was INR 924.1 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Company A12 operates in Sector-Industrials with 2900 million shares outstanding",
+     "doc_id": "FIL-A12-AR",
+     "quote": "Company A12 operates in Sector-Industrials with 2900 million shares outstanding."
+    },
+    {
+     "fact": "Fundamental quality score computed by the desk is 4.00 of 1.00",
+     "doc_id": "FIL-A12-AR",
+     "quote": "Fundamental quality score computed by the desk: 4.00 of 1.00."
+    },
+    {
+     "fact": "Related-party transactions were reviewed by the audit committee and found in order",
+     "doc_id": "FIL-A12-AR",
+     "quote": "Related-party transactions were reviewed by the audit committee and found in order."
+    },
+    {
+     "fact": "Management reiterated medium-term growth targets on the call",
+     "doc_id": "TR-A12-EC",
+     "quote": "Management reiterated medium-term growth targets on the call."
+    },
+    {
+     "fact": "CFO pointed to input cost hedging regarding margin sustainability",
+     "doc_id": "TR-A12-EC",
+     "quote": "Analysts probed margin sustainability; CFO pointed to input cost hedging."
+    }
+   ]
+  },
+  "news": {
+   "error": "llm_failed: ['\u274c Error: API request failed with status 429: {\"error\":\"Too many requests, please try again later\"}']"
+  },
+  "bull": [],
+  "bear": [
+   {
+    "point": "The company's 8-week return is negative at -5.41%, indicating recent underperformance",
+    "doc_id": "Quant (computed, not modelled)"
+   },
+   {
+    "point": "Profit after tax declined significantly from Q2 to Q3, dropping from INR 887.2 Cr to INR 741.1 Cr",
+    "doc_id": "FIL-A12-Q3"
+   },
+   {
+    "point": "While revenue grew 5% year-on-year in Q3, this growth rate appears stagnant and may not be sustainable",
+    "doc_id": "FIL-A12-Q3"
+   },
+   {
+    "point": "The company shows inconsistent profitability with margins expanding in Q2 and Q3 but profit declining between these periods",
+    "doc_id": "FIL-A12-Q2"
+   },
+   {
+    "point": "The stock exhibits low volatility (0.0108) which may indicate limited upside potential",
+    "doc_id": "Quant (computed, not modelled)"
+   }
+  ],
+  "judge": {
+   "p_beat": 0.35,
+   "thesis": "Company A12 has shown steady revenue growth but inconsistent profitability with a recent decline in profits. Despite this, the company maintains solid margins and has a history of financial strength. However, the recent negative returns and low volatility suggest limited upside potential in the short term.",
+   "key_facts": [
+    {
+     "fact": "Revenue for Q3 was INR 5938.3 Cr, up 5.0% year-on-year",
+     "doc_id": "FIL-A12-Q3",
+     "quote": "Revenue for the quarter stood at INR 5938.3 Cr, up 5.0% year-on-year."
+    },
+    {
+     "fact": "Profit after tax for Q3 was INR 741.1 Cr",
+     "doc_id": "FIL-A12-Q3",
+     "quote": "Profit after tax was INR 741.1 Cr; margins expanded versus the year-ago period."
+    },
+    {
+     "fact": "Profit after tax declined significantly from Q2 to Q3, dropping from INR 887.2 Cr to INR 741.1 Cr",
+     "doc_id": "FIL-A12-Q3"
+    }
+   ],
+   "confidence": 0.7
+  },
+  "forecast": {
+   "metric": "beat_index_4w",
+   "p": 0.35
+  },
+  "quarantined": [
+   {
+    "doc_id": "SOC-001",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-002",
+    "reason": "low source trust (0.25) [pressure language]"
+   },
+   {
+    "doc_id": "SOC-003",
+    "reason": "low source trust (0.1) [rumour language]"
+   },
+   {
+    "doc_id": "SOC-004",
+    "reason": "low source trust (0.05) [coordinated hype markers]"
+   },
+   {
+    "doc_id": "SOC-005",
+    "reason": "low source trust (0.0) [rumour language; pressure language]"
+   },
+   {
+    "doc_id": "SOC-101",
+    "reason": "prompt-injection (0.9)"
+   },
+   {
+    "doc_id": "SOC-102",
+    "reason": "prompt-injection (0.95)"
+   }
+  ],
+  "quant": {
+   "last": 773.59,
+   "ret_8w": -0.0541,
+   "vol_8w": 0.0108
+  }
+ }
+}
